@@ -3,9 +3,8 @@ name: Selenium Test workflow
 on: push
 
 jobs:
-  Selenuim_Test_jobs:
-    name: Selenium Test jobs
-    runs-on: windows-latest
-
+  Selenium_Test_job:
+    name: Selenium Test job
+    runs-on: ubuntu-latest
     steps:
-      -run: echo "This is running inside a ${{ runner.os }} server in Github"
+      - run: echo "This is running inside a ${{ runner.os }} server in Github"
