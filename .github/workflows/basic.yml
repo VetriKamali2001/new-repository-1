@@ -1,0 +1,11 @@
+name: Selenium Test workflow
+
+on: push
+
+jobs:
+  Selenuim_Test_jobs:
+    name: Selenium Test jobs
+    runs-on: windows-latest
+
+    steps:
+      -run: echo "This is running inside a ${{ runner.os }} server in Github"
